@@ -1,0 +1,30 @@
+# ===== Arquivos compilados do Java =====
+*.class
+
+# ===== Pastas geradas pela IDE / ferramentas de build =====
+out/
+bin/
+build/
+target/
+
+# ===== IntelliJ IDEA =====
+.idea/
+*.iml
+
+# ===== VS Code =====
+.vscode/
+
+# ===== Eclipse / NetBeans =====
+.classpath
+.project
+.settings/
+nbproject/
+
+# ===== Pacotes e logs =====
+*.jar
+*.war
+*.log
+
+# ===== Arquivos do sistema operacional =====
+.DS_Store
+Thumbs.db
